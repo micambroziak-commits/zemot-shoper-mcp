@@ -1,0 +1,18 @@
+# dane dostępowe – NIGDY w repozytorium
+.env
+*.env
+!.env.example
+# dane robocze łącznika
+kopie/
+eksport/
+logi/
+dziennik_zmian.csv
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
